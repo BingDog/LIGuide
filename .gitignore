@@ -1,0 +1,62 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.ipynb_checkpoints/
+
+# Environments
+.env
+.venv/
+venv/
+env/
+*.egg-info/
+
+# Data and checkpoints
+data/
+pretrained_models/
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.lmdb
+*.lmdb-lock
+
+# Logs and experiment outputs
+logs/
+logs_*/
+outputs/
+outputs_*/
+experiments/
+experiments_*/
+runs/
+tmp/
+
+# Generated molecular files and docking intermediates
+*.sdf
+*.mol
+*.mol2
+*.pdb
+*.pdbqt
+*.pqr
+
+# Tables and figures generated during analysis
+*.csv
+*.xlsx
+*.png
+*.jpg
+*.jpeg
+*.svg
+*.pdf
+
+# Archives
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.rar
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

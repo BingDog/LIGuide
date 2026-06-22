@@ -1,0 +1,13 @@
+numpy
+scipy
+scikit-learn
+tqdm
+pyyaml
+easydict
+lmdb
+tensorboard
+rdkit
+openbabel
+meeko==0.1.dev3
+pdb2pqr
+vina==1.2.2
